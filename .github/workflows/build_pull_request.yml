@@ -28,7 +28,7 @@ jobs:
       - name: Build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: ./gradlew build:buildAndroid --no-daemon
+        run: ./gradlew buildAndroid --no-daemon
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
